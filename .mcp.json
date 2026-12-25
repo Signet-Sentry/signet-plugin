@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "signet": {
+      "type": "http",
+      "url": "https://signetsentry.com/v1/mcp"
+    }
+  }
+}

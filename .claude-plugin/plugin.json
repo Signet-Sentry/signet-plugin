@@ -1,0 +1,25 @@
+{
+  "name": "signet",
+  "displayName": "Signet Sentry",
+  "version": "1.0.0",
+  "description": "Adds Signet Sentry to your app, so sign-ups, sign-ins and checkouts are checked for bots, fake accounts and fraud. With test keys: you go live yourself.",
+  "author": {
+    "name": "Signet Sentry",
+    "url": "https://signetsentry.com"
+  },
+  "homepage": "https://signetsentry.com/mcp",
+  "repository": "https://github.com/Signet-Sentry/signet-plugin",
+  "license": "MIT",
+  "keywords": [
+    "fraud",
+    "bots",
+    "sign-up",
+    "checkout",
+    "security"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://signetsentry.com/guide/cli#setup",
+  "supportUrl": "https://signetsentry.com/contact",
+  "privacyPolicyUrl": "https://signetsentry.com/privacy",
+  "termsOfServiceUrl": "https://signetsentry.com/terms"
+}

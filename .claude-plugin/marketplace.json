@@ -1,0 +1,14 @@
+{
+  "name": "signet-sentry",
+  "description": "Signet Sentry's plugin for coding assistants",
+  "owner": {
+    "name": "Signet Sentry"
+  },
+  "plugins": [
+    {
+      "name": "signet",
+      "description": "Adds Signet Sentry to your app, so sign-ups, sign-ins and checkouts are checked for bots, fake accounts and fraud. With test keys: you go live yourself.",
+      "source": "./"
+    }
+  ]
+}

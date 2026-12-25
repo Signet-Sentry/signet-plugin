@@ -1,0 +1,38 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "signet",
+  "version": "1.0.0",
+  "description": "Adds Signet Sentry to your app, so sign-ups, sign-ins and checkouts are checked for bots, fake accounts and fraud. With test keys: you go live yourself.",
+  "author": {
+    "name": "Signet Sentry",
+    "url": "https://signetsentry.com"
+  },
+  "homepage": "https://signetsentry.com/mcp",
+  "repository": "https://github.com/Signet-Sentry/signet-plugin",
+  "license": "MIT",
+  "keywords": [
+    "fraud",
+    "bots",
+    "sign-up",
+    "checkout",
+    "security"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Signet Sentry",
+        "shortDescription": "Stop bots, fake accounts and fraud in your app",
+        "longDescription": "Say \"add Signet Sentry to my project\". Your assistant puts the tag on your pages and the check on your server, with test keys that go straight into your env file. You choose what is checked, and you go live yourself.",
+        "developerName": "Signet Sentry",
+        "category": "Developer Tools",
+        "websiteURL": "https://signetsentry.com",
+        "privacyPolicyURL": "https://signetsentry.com/privacy",
+        "termsOfServiceURL": "https://signetsentry.com/terms",
+        "defaultPrompt": [
+          "Add Signet Sentry to this project"
+        ],
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
